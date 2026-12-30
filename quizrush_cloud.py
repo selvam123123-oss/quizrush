@@ -974,14 +974,15 @@ HTML = r"""<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport"
       content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#46178f">
+<meta name="theme-color" content="#14545e">
 <meta name="referrer" content="no-referrer">
 <title>QuizRush Live Cloud</title>
 <style>
 :root {
-    --purple:#46178f;
-    --dark:#2d095f;
-    --light:#7138cc;
+    --purple:#14545e;
+    --dark:#14333d;
+    --light:#267881;
+
     --bg:#f5f3fa;
     --text:#211b30;
     --muted:#756d83;
@@ -1039,7 +1040,7 @@ a {color:inherit}
     font-weight:950;
     letter-spacing:-1.8px;
 }
-.brand span {color:#a05cf5}
+.brand span {color:#9a4c2f}
 .live {
     font-size:10px;
     letter-spacing:1px;
@@ -1062,7 +1063,8 @@ a {color:inherit}
     box-shadow:var(--shadow);
 }
 .hero {
-    background:linear-gradient(125deg,#35106e,#7138cc);
+    background:linear-gradient(125deg,#14333d,#267881);
+
     color:white;
     border-radius:24px;
     padding:42px;
@@ -1258,10 +1260,11 @@ label {
     width:20px;height:20px;
     accent-color:#222;
 }
-.color-0 {background:var(--red)}
-.color-1 {background:var(--blue)}
-.color-2 {background:var(--yellow)}
-.color-3 {background:var(--green)}
+.color-0 {background:#086f70}
+.color-1 {background:#9a4c2f}
+.color-2 {background:#883d62}
+.color-3 {background:#405f78}
+
 .notice {
     padding:15px 18px;
     border-radius:12px;
@@ -1282,7 +1285,8 @@ label {
 }
 .stage {
     min-height:calc(100vh - 75px);
-    background:radial-gradient(circle at top,#7538c6,#35106e);
+    background:radial-gradient(circle at top,#276b74,#17343e);
+
     color:white;
     padding:25px 4% 45px;
 }
@@ -1417,7 +1421,8 @@ label {
 .timer-inner {
     width:74px;height:74px;
     border-radius:50%;
-    background:#4b1b8d;
+    background:#164953;
+
     display:grid;
     place-items:center;
     font-size:30px;
@@ -1663,7 +1668,7 @@ footer {
 }
 
 .qr-join-heading {
-    color: #46178f;
+    color: #14545e;
     font-size: 20px;
     font-weight: 900;
     margin: 0;
@@ -1961,7 +1966,7 @@ const HOST_KEY = "quizrush_cloud_host_v1";
 const PLAYER_KEY = "quizrush_cloud_player_v1";
 
 const THEMES = {
-    purple:["🧠","linear-gradient(135deg,#46178f,#a05cf5)"],
+    purple:["🧠","linear-gradient(135deg,#14545e,#9a4c2f)"],
     blue:["🌍","linear-gradient(135deg,#0756b1,#36b9e9)"],
     green:["🔬","linear-gradient(135deg,#087f5b,#69c34d)"],
     orange:["⚡","linear-gradient(135deg,#e65100,#ffbd39)"],
